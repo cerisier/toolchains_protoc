@@ -52,6 +52,18 @@ PROTOC_PLATFORMS = {
 
 # Synced from https://github.com/protocolbuffers/protobuf/releases:
 PROTOC_VERSIONS = {
+    "v38.0-rc1": {
+        "protoc-38.0-rc-1-linux-aarch_64.zip": "sha384-zwRKgqrBJ3TuFwlfRa4Iz5eOAqdx8eUQlUnFo/Fc1El+AH8BuCH62A8Lcy3oRVkE",
+        "protoc-38.0-rc-1-linux-ppcle_64.zip": "sha384-Gx3NvHrJ+rwivVUwjoWAIW7v+GF7bvfy1kWwa0vDCaaaNFH7nXZ6LGTSrF8IqndW",
+        "protoc-38.0-rc-1-linux-s390_64.zip": "sha384-znixLTJf4DKhK5skDLbssW+M3wnlbf7bh1Qgydx0/Pim1H4XOEiw4173qTAkAewk",
+        "protoc-38.0-rc-1-linux-x86_32.zip": "sha384-cqb9LaSWcYsytaMQCFW6wvBjc+Yk0BEhqUdrWBzvo/Nhy8x8657TBZWVJ9V8wpUr",
+        "protoc-38.0-rc-1-linux-x86_64.zip": "sha384-5Yllsnhw80P1YRnrUBtrtk4Y6AZqIvvLdZexZ/VOhK5Wsd20hJ2KlPgBUPcqVG0Q",
+        "protoc-38.0-rc-1-osx-aarch_64.zip": "sha384-UlctmTTuZTCSlZMvVB64QNBX4uSp9KFpa0a66J6J6hQHw12h43gYJTkT3Mf9R+PH",
+        "protoc-38.0-rc-1-osx-universal_binary.zip": "sha384-OjP9lkLOHWbqIiwAwkvNqr0cDaobCgdkfo7ex1sRE7tIrffsfQKpUG2JnPx7A4iB",
+        "protoc-38.0-rc-1-osx-x86_64.zip": "sha384-W5hen8cWlJpNaGpUdNKViCK77pbZFbg2dn+jSEgfrKLKp3CQ1wS9L9GqAJFXs/P7",
+        "protoc-38.0-rc-1-win32.zip": "sha384-5K20qWmZgmQC2Hh6peMqPx0r2A8tD9/nmQThyJYGVL/nTNkXRIj8aD3tbVLy4lqF",
+        "protoc-38.0-rc-1-win64.zip": "sha384-NgxhXVhT0RSrEbEJ41O7Mb+Q53OcgB5TCvgtjSG6pjDY45CfnMucgFKYSujwYHks",
+    },
     "v29.0-rc3": {
         "protoc-29.0-rc-3-linux-aarch_64.zip": "sha384-NxW815e4bZ0qLnO9GxzUdkaoDQClQUdrv7aPB6qMMCG8hScx5ob43LSbsYVtcFhi",
         "protoc-29.0-rc-3-linux-ppcle_64.zip": "sha384-teeXNAu6p1em3GVzaxD2RcMLSY7SBiIBt+FC0mooiTrz/MxZmJnwDzA7W3Gq7Hlj",
